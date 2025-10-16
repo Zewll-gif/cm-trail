@@ -1,0 +1,49 @@
+{
+    "trails": [
+        {
+            "id": "phalad",
+            "name_th": " เส้นทางศึกษาธรรมชาติวัดผาลาด หรือ Monk’s Trail ",
+            "name_en": "Wat Pha Lat Monk's Trail",
+            "difficulty": "moderate",
+            "distance_km": 3.2,
+            "cover": "https://img.wongnai.com/p/1920x0/2018/09/20/3d2199ef719a47e6aa4bc5e2af106e2f.jpg",
+            "geojson": "data/phalat.geojson"
+        },
+        {
+            "id": "monthathan",
+            "name_th": "เส้นทางศึกษาธรรมชาติน้ำตกมณฑาธาร",
+            "name_en": "Montha Than Falls Nature Trail",
+            "difficulty": "easy",
+            "distance_km": 1.5,
+            "cover": "https://cdn.reviewchiangmai.com/wp-content/uploads/2023/07/20194644/10-Montha-Than-Waterfall-true-dtac.webp",
+            "geojson": "data/montha.geojson"
+        },
+        {
+            "id": "suthep",
+            "name_th": "ศูนย์ศึกษาธรรมชาติและสัตว์ป่า เชิงดอยสุเทพ",
+            "name_en": "Doi Suthep Nature Trail",
+            "difficulty": "moderate",
+            "distance_km": 2.8,
+            "cover": "https://villasanpakoi.com/wp-content/uploads/2025/08/532245503_1191631116339489_8689689035799240543_n.jpg",
+            "geojson": "data/omong.geojson"
+        },
+        {
+            "id": "huamoo",
+            "name_th": "เส้นทางศึกษาธรรมชาติยอดดอยปุย (ดอยหัวหมู)",
+            "name_en": "Doi Hua Moo Trail",
+            "difficulty": "moderate",
+            "distance_km": 3,
+            "cover": "https://pbs.twimg.com/media/EBi6gphU0AEWfSE?format=jpg&name=large",
+            "geojson": "data/doihuamoo.geojson"
+        },
+        {
+            "id": "huaytungtao",
+            "name_th": "น้ำตกห้วยตึงเฒ่า",
+            "name_en": "Huay Tung Tao Trail",
+            "difficulty": "moderate",
+            "distance_km": 2,
+            "cover": "https://f.ptcdn.info/144/088/000/mb7lzynw1aytiNj64yr8-o.jpg",
+            "geojson": "data/huaytt.geojson"
+        }
+    ]
+}

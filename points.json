@@ -1,0 +1,154 @@
+{
+    "points": [
+        {
+            "id": 1,
+            "name": "ดอยหัวหมู (ยอดดอยปุย)",
+            "park": "อุทยานแห่งชาติดอยสุเทพ-ปุย",
+            "location": "เชียงใหม่",
+            "type": "viewpoint",
+            "distance_km": 3,
+            "elevation_m": 1685,
+            "coordinates": {
+                "lat": 18.836848595669945,
+                "lng": 98.88925908044197
+            },
+            "icon": "summit",
+            "color": "#e6550d"
+        },
+        {
+            "id": 2,
+            "name": "น้ำตกมณฑาธาร",
+            "park": "อุทยานแห่งชาติดอยสุเทพ-ปุย",
+            "location": "เชียงใหม่",
+            "type": "waterfall",
+            "distance_km": 1.5,
+            "elevation_m": "680-785",
+            "coordinates": {
+                "lat": 18.8050,
+                "lng": 98.9200
+            },
+            "icon": "waterfall",
+            "color": "#2b8cbe"
+        },
+        {
+            "id": 3,
+            "name": "วัดผาลาด (Monk's Trail)",
+            "park": "อุทยานแห่งชาติดอยสุเทพ-ปุย",
+            "location": "เชียงใหม่",
+            "type": "temple",
+            "distance_km": 3,
+            "elevation_m": "440-615",
+            "coordinates": {
+                "lat": 18.822710243253916,
+                "lng": 98.9172073669484
+            },
+            "icon": "temple",
+            "color": "#756bb1"
+        },
+        {
+            "id": 5,
+            "name": "น้ำตกห้วยตึงเฒ่า",
+            "park": "อ่างเก็บน้ำห้วยตึงเฒ่า",
+            "location": "ต.ดอนแก้ว อ.แม่ริม",
+            "type": "waterfall",
+            "distance_km": "1.5-2",
+            "elevation_m": null,
+            "coordinates": {
+                "lat": 18.862696382180843,
+                "lng": 98.92215674986954
+            },
+            "icon": "waterfall",
+            "color": "#2b8cbe"
+        },
+        {
+            "id": 6,
+            "name": "ดอยผากลอง",
+            "park": "อุทยานแห่งชาติดอยสุเทพ-ปุย",
+            "location": "เชียงใหม่",
+            "type": "viewpoint",
+            "distance_km": 4,
+            "elevation_m": 1400,
+            "coordinates": {
+                "lat": 18.83926372506293,
+                "lng": 98.866498952488
+            },
+            "icon": "summit",
+            "color": "#e6550d"
+        },
+        {
+            "id": 17,
+            "name": "กิ่วแม่ปาน",
+            "park": "อุทยานแห่งชาติดอยอินทนนท์",
+            "location": "อ.จอมทอง",
+            "type": "nature_trail",
+            "distance_km": 3,
+            "elevation_m": 2200,
+            "coordinates": {
+                "lat": 18.558924709015315,
+                "lng": 98.47941668281123
+            },
+            "icon": "trail",
+            "color": "#31a354"
+        },
+        {
+            "id": 20,
+            "name": "ดอยหลวงเชียงดาว",
+            "park": "เขตรักษาพันธุ์สัตว์ป่าเชียงดาว",
+            "location": "ต.เชียงดาว อ.เชียงดาว",
+            "type": "summit",
+            "distance_km": "6.5/8.5",
+            "elevation_m": 2275,
+            "coordinates": {
+                "lat": 19.4004287759086,
+                "lng": 98.87783141448229
+            },
+            "icon": "summit",
+            "color": "#e6550d"
+        },
+        {
+            "id": 23,
+            "name": "ดอยผ้าห่มปก",
+            "park": "อุทยานแห่งชาติดอยผ้าห่มปก",
+            "location": "ต.โป่งน้ำร้อน อ.ฝาง",
+            "type": "summit",
+            "distance_km": 5,
+            "elevation_m": 2285,
+            "coordinates": {
+                "lat": 19.996818071674635,
+                "lng": 99.14437574807029
+            },
+            "icon": "summit",
+            "color": "#e6550d"
+        },
+        {
+            "id": 26,
+            "name": "น้ำตกแม่สา",
+            "park": "อุทยานแห่งชาติดอยสุเทพ-ปุย",
+            "location": "ต.แม่แรม อ.แม่ริม",
+            "type": "waterfall",
+            "distance_km": 1.5,
+            "elevation_m": null,
+            "coordinates": {
+                "lat": 18.906363068505414,
+                "lng": 98.89737884879959
+            },
+            "icon": "waterfall",
+            "color": "#2b8cbe"
+        },
+        {
+            "id": 27,
+            "name": "ออบหลวง",
+            "park": "อุทยานแห่งชาติออบหลวง",
+            "location": "ต.หางดง อ.ฮอด",
+            "type": "canyon",
+            "distance_km": 1.2,
+            "elevation_m": "280-1980",
+            "coordinates": {
+                "lat": 18.190577455903888,
+                "lng": 98.5279142401997
+            },
+            "icon": "canyon",
+            "color": "#fd8d3c"
+        }
+    ]
+}
