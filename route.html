@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CM Trail — Map</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- MapLibre -->
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/maplibre-gl-leaflet@0.0.18/leaflet-maplibre-gl.js"></script>
+
+  <!-- Turf -->
+  <script src="https://cdn.jsdelivr.net/npm/@turf/turf@6/turf.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Home Button -->
+  <a href="index.html" class="home-btn">
+    <i class="fas fa-home"></i>
+  </a>
+
+  <!-- Header -->
+  <header class="map-header">
+    <a class="brand" href="index.html">
+      <i class="fas fa-arrow-left"></i>
+      CM Trail
+    </a>
+    <div class="map-tools">
+      <select id="basemap">
+        <option value="satellite">ดาวเทียม</option>
+        <option value="esritopo">ภูมิประเทศ</option>
+        <option value="esristreet">ถนน</option>
+        <option value="thai">ไทย</option>
+        <option value="terrain">ภูมิประเทศ</option>
+        <option value="maptiler">Vector</option>
+        <option value="osm">OSM</option>
+      </select>
+
+      <button id="locate" class="locate-btn">📍 ตำแหน่งฉัน</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="map-layout">
+    <aside id="meta" class="sidebar"></aside>
+    <section class="map-container">
+      <div id="map"></div>
+      <div class="map-legend">
+        <i style="background:#2b8cbe"></i>เส้นทาง ·
+        <span class="point-marker"></span>จุดเดินป่า
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 CM Trail</p>
+  </footer>
+
+  <!-- ระบบรีวิว -->
+  <script src="js/review-system.js"></script>
+  <script src="js/route.js"></script>
+</body>
+
+</html>
